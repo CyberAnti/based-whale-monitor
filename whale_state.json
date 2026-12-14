@@ -1,14 +1,14 @@
 {
   "Ethereum": {
-    "last_block": 26631077,
+    "last_block": 26631470,
     "sent": []
   },
   "BNB Chain": {
-    "last_block": 138962984,
+    "last_block": 138972984,
     "sent": []
   },
   "HyperEVM": {
-    "last_block": 52779959,
+    "last_block": 52781459,
     "sent": []
   }
 }

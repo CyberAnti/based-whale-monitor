@@ -1,14 +1,19 @@
 {
   "Ethereum": {
     "last_block": 26643715,
-    "sent": []
+    "sent": [
+      "0x04aadc549bf0788904228abd841e08a70025e6e23d7a8adf373e83e42ddc9511:400",
+      "0x586742516909b182f5e3231212deb2788fcbb2fbf1990b2498e11788f930ace9:315",
+      "0x2569a40485377b65b28cd648f2ce8feef19fb92e1434fea5a4a7002005aeb73b:3",
+      "0xa3b5c5d7a15063bf4114312d7836f1bf41ef94cce223c99bdd284a0c57f97a4b:732"
+    ]
   },
   "BNB Chain": {
-    "last_block": 139312984,
+    "last_block": 139322984,
     "sent": []
   },
   "HyperEVM": {
-    "last_block": 52812959,
+    "last_block": 52813959,
     "sent": []
   }
 }

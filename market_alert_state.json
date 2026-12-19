@@ -484,6 +484,11 @@
       "timestamp": 1797658070.0,
       "price": 0.057271,
       "volume": 6533408.0
+    },
+    {
+      "timestamp": 1797660055.0,
+      "price": 0.057402,
+      "volume": 6503232.0
     }
   ],
   "last_alerts": {

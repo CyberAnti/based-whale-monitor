@@ -1,7 +1,11 @@
 {
   "Ethereum": {
     "last_block": 26671847,
-    "sent": []
+    "sent": [
+      "0x8e0c821ff14f00f08111444e5cbe714f072f57fe9fabad84eb59b8123b3d6a94:70",
+      "0x53496abd195ed483e981e3c7376592c98c225f22772351cad2b07ea9aac491b2:579",
+      "0x4c0d21d2ccac455b603425fc9657f1e0e99c5e7e6b778a2b40fc16c59d4cda5a:488"
+    ]
   },
   "BNB Chain": {
     "last_block": 139842984,

@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "timestamp": 1797900897.0,
-      "price": 0.055833,
-      "volume": 5469574.0
-    },
-    {
       "timestamp": 1797904438.0,
       "price": 0.056527,
       "volume": 5369331.0
@@ -424,6 +419,11 @@
       "timestamp": 1798157096.0,
       "price": 0.058465,
       "volume": 3433139.0
+    },
+    {
+      "timestamp": 1798161356.0,
+      "price": 0.058168,
+      "volume": 3691131.0
     }
   ],
   "last_alerts": {

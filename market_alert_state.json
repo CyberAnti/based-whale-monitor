@@ -1,41 +1,6 @@
 {
   "history": [
     {
-      "timestamp": 1798164952.0,
-      "price": 0.057547,
-      "volume": 3612051.0
-    },
-    {
-      "timestamp": 1798167889.0,
-      "price": 0.057354,
-      "volume": 3659237.0
-    },
-    {
-      "timestamp": 1798171191.0,
-      "price": 0.05703,
-      "volume": 3708116.0
-    },
-    {
-      "timestamp": 1798174374.0,
-      "price": 0.0569,
-      "volume": 3742358.0
-    },
-    {
-      "timestamp": 1798177493.0,
-      "price": 0.057182,
-      "volume": 3773541.0
-    },
-    {
-      "timestamp": 1798180663.0,
-      "price": 0.056906,
-      "volume": 3736074.0
-    },
-    {
-      "timestamp": 1798185042.0,
-      "price": 0.056179,
-      "volume": 3603071.0
-    },
-    {
       "timestamp": 1798188353.0,
       "price": 0.056533,
       "volume": 3472530.0
@@ -404,6 +369,11 @@
       "timestamp": 1798420848.0,
       "price": 0.056979,
       "volume": 3139764.0
+    },
+    {
+      "timestamp": 1798447067.0,
+      "price": 0.054498,
+      "volume": 3446848.0
     }
   ],
   "last_alerts": {
